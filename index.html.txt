@@ -1,0 +1,33 @@
+crear index.html<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>GothicBot</title>
+  <style>
+    body {
+      background: #0b0b0b;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      background: #5865F2;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>gothicbot</h1>
+  <p>Bienvenido a la página oficial de mi bot de Discord.</p>
+
+  <a href="https://discord.com/oauth2/authorize?client_id=1467552621953945731">Invitar al bot</a>
+
+</body>
+</html>
